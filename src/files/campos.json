@@ -1,0 +1,1848 @@
+{
+"items": [
+	{
+		"campo" : "boletaIdLevanta",
+		"etiqueta" : "Id Boleta Levanta",
+		"codigo" : "0.0.1"
+	},
+	{
+		"campo" : "boletaId",
+		"etiqueta" : "Id Boleta",
+		"codigo" : "0.0.2"
+	},
+	{
+		"campo" : "terrenos",
+		"etiqueta" : "null",
+		"codigo" : "0.1.2"
+	},
+	{
+		"campo" : "personaProductora",
+		"etiqueta" : "null",
+		"codigo" : "0.2"
+	},
+	{
+		"campo" : "cultivos",
+		"etiqueta" : "null",
+		"codigo" : "0.3.1"
+	},
+	{
+		"campo" : "cultivosForestales",
+		"etiqueta" : "null",
+		"codigo" : "0.3.2"
+	},
+	{
+		"campo" : "bovino",
+		"etiqueta" : "null",
+		"codigo" : "0.4.2"
+	},
+	{
+		"campo" : "porcino",
+		"etiqueta" : "null",
+		"codigo" : "0.4.3"
+	},
+	{
+		"campo" : "pollo",
+		"etiqueta" : "null",
+		"codigo" : "0.4.4"
+	},
+	{
+		"campo" : "pecuarioOtro",
+		"etiqueta" : "null",
+		"codigo" : "0.4.5"
+	},
+	{
+		"campo" : "miembroHogar",
+		"etiqueta" : "null",
+		"codigo" : "0.8"
+	},
+	{
+		"campo" : "personaInformante",
+		"etiqueta" : "null",
+		"codigo" : "0.9.1"
+	},
+	{
+		"campo" : "provincia",
+		"etiqueta" : "Provincia",
+		"codigo" : "1.1.1"
+	},
+	{
+		"campo" : "canton",
+		"etiqueta" : "Cantón",
+		"codigo" : "1.1.2"
+	},
+	{
+		"campo" : "parroquia",
+		"etiqueta" : "Parroquia",
+		"codigo" : "1.1.3"
+	},
+	{
+		"campo" : "sectorMuestreo",
+		"etiqueta" : "Sector muestreo",
+		"codigo" : "1.1.4"
+	},
+	{
+		"campo" : "poligono",
+		"etiqueta" : "Polígono",
+		"codigo" : "1.1.5"
+	},
+	{
+		"campo" : "numeroUPA",
+		"etiqueta" : "Número UPA",
+		"codigo" : "1.1.6"
+	},
+	{
+		"campo" : "codigoEncuestador",
+		"etiqueta" : "Código encuestador\/a",
+		"codigo" : "1.1.7"
+	},
+	{
+		"campo" : "numeroBoleta",
+		"etiqueta" : "Número de boleta",
+		"codigo" : "1.1.8"
+	},
+	{
+		"campo" : "codigoUPA",
+		"etiqueta" : "Codigo UPA",
+		"codigo" : "1.1.9"
+	},
+	{
+		"campo" : "isUsoDeSuelo",
+		"etiqueta" : "¿El terreno a ser encuestado tiene evidencias de uso con fines agrícolas, pecuarios, apícolas, silvícolas y\/o fungicultura?",
+		"codigo" : "1.2.1"
+	},
+	{
+		"campo" : "terrenoNo",
+		"etiqueta" : "Terreno  No.",
+		"codigo" : "1.2.2"
+	},
+	{
+		"campo" : "tenencia",
+		"etiqueta" : "Tenencia de la tierra.",
+		"codigo" : "1.2.3"
+	},
+	{
+		"campo" : "accesoTierra",
+		"etiqueta" : "Acceso a la tierra.",
+		"codigo" : "1.2.4"
+	},
+	{
+		"campo" : "coberturaTierra",
+		"etiqueta" : "Cobertura de uso de la tierra.",
+		"codigo" : "1.2.5"
+	},
+	{
+		"campo" : "superficieUnidad",
+		"etiqueta" : "Superficie Unidad de Medida",
+		"codigo" : "1.2.6.1"
+	},
+	{
+		"campo" : "superficie",
+		"etiqueta" : "Superficie",
+		"codigo" : "1.2.6.2"
+	},
+	{
+		"campo" : "isInfraestructura",
+		"etiqueta" : "Infraestructura agropecuaria",
+		"codigo" : "1.2.7.1"
+	},
+	{
+		"campo" : "isManoDeObra",
+		"etiqueta" : "Mano de obra",
+		"codigo" : "1.2.7.2"
+	},
+	{
+		"campo" : "isMaquinariaImplementos",
+		"etiqueta" : "Maquinaria, equipos y\/o implementos",
+		"codigo" : "1.2.7.3"
+	},
+	{
+		"campo" : "isTerrenoPrincipal",
+		"etiqueta" : "Terreno principal",
+		"codigo" : "1.2.8"
+	},
+	{
+		"campo" : "isPersonaNatural",
+		"etiqueta" : "Persona Natural",
+		"codigo" : "2.1.1.1"
+	},
+	{
+		"campo" : "primerNombre",
+		"etiqueta" : "Primer nombre",
+		"codigo" : "2.1.1.1.1"
+	},
+	{
+		"campo" : "segundoNombre",
+		"etiqueta" : "Segundo nombre",
+		"codigo" : "2.1.1.1.2"
+	},
+	{
+		"campo" : "primerApellido",
+		"etiqueta" : "Primer apellido",
+		"codigo" : "2.1.1.1.3"
+	},
+	{
+		"campo" : "segundoApellido",
+		"etiqueta" : "Segundo apellido",
+		"codigo" : "2.1.1.1.4"
+	},
+	{
+		"campo" : "isPersonaJuridica",
+		"etiqueta" : "Personería Jurídica",
+		"codigo" : "2.1.1.2"
+	},
+	{
+		"campo" : "razonSocial",
+		"etiqueta" : "Razón social",
+		"codigo" : "2.1.1.2.1"
+	},
+	{
+		"campo" : "tipoIdentificacion",
+		"etiqueta" : "Tipo de Identificación",
+		"codigo" : "2.2.1"
+	},
+	{
+		"campo" : "identificacion",
+		"etiqueta" : "Identificacion",
+		"codigo" : "2.2.2"
+	},
+	{
+		"campo" : "isViveTerrenoEntrevista",
+		"etiqueta" : "La persona productora (PP) vive en alguno de los terrenos",
+		"codigo" : "2.3.1"
+	},
+	{
+		"campo" : "provinciaVive",
+		"etiqueta" : "Provincia",
+		"codigo" : "2.3.1.2.1"
+	},
+	{
+		"campo" : "cantonVive",
+		"etiqueta" : "Cantón",
+		"codigo" : "2.3.1.2.2"
+	},
+	{
+		"campo" : "parroquiaVive",
+		"etiqueta" : "Parroquia",
+		"codigo" : "2.3.1.2.3"
+	},
+	{
+		"campo" : "distanciaAlDomicilio",
+		"etiqueta" : "Distancia del terreno principal al domicilio(kilómetros)",
+		"codigo" : "2.3.1.2.4"
+	},
+	{
+		"campo" : "isTelefonoConvencional",
+		"etiqueta" : "Tiene teléfono convencional?",
+		"codigo" : "2.4.1.1.1"
+	},
+	{
+		"campo" : "telefonoConvencional",
+		"etiqueta" : "Teléfono convencional",
+		"codigo" : "2.4.1.1.2"
+	},
+	{
+		"campo" : "isTelefonoCelular",
+		"etiqueta" : "Tiene teléfono celular?",
+		"codigo" : "2.4.1.2.1"
+	},
+	{
+		"campo" : "telefonoCelular",
+		"etiqueta" : "Teléfono celular",
+		"codigo" : "2.4.1.2.2"
+	},
+	{
+		"campo" : "isDireccionEmail",
+		"etiqueta" : "Correo electrónico",
+		"codigo" : "2.4.1.3.1"
+	},
+	{
+		"campo" : "direccionEmail",
+		"etiqueta" : "Tiene correo electrónico",
+		"codigo" : "2.4.1.3.2"
+	},
+	{
+		"campo" : "isInternet",
+		"etiqueta" : "Internet",
+		"codigo" : "2.4.1.4"
+	},
+	{
+		"campo" : "isComputadora",
+		"etiqueta" : "Computadora",
+		"codigo" : "2.4.1.5"
+	},
+	{
+		"campo" : "isServicioHigienico",
+		"etiqueta" : "Servicio higiénico o escusado",
+		"codigo" : "2.5.1.1"
+	},
+	{
+		"campo" : "isAguaPorTuberia",
+		"etiqueta" : "Agua por tubería",
+		"codigo" : "2.5.1.2"
+	},
+	{
+		"campo" : "isAguaOtroMedio",
+		"etiqueta" : "Agua por otros medios (tanquero, lluvia, río, etc.)",
+		"codigo" : "2.5.1.3"
+	},
+	{
+		"campo" : "isEnergiaElectrica",
+		"etiqueta" : "Energía eléctrica - red pública (medidor propio)",
+		"codigo" : "2.5.1.4"
+	},
+	{
+		"campo" : "isAsistenciaTecnica",
+		"etiqueta" : "Asistencia técnica",
+		"codigo" : "2.6.1.1"
+	},
+	{
+		"campo" : "isLegalizacionTierra",
+		"etiqueta" : "Legalización de tierras",
+		"codigo" : "2.6.1.2"
+	},
+	{
+		"campo" : "isAsesoramientoTecnico",
+		"etiqueta" : "Asesoramiento técnico",
+		"codigo" : "2.6.1.3"
+	},
+	{
+		"campo" : "isKitAgricola",
+		"etiqueta" : "Kits agrícolas",
+		"codigo" : "2.6.1.4"
+	},
+	{
+		"campo" : "isVacunaAgrocalidad",
+		"etiqueta" : "Campañas vacunación (Agrocalidad)",
+		"codigo" : "2.6.1.5"
+	},
+	{
+		"campo" : "isAccesoRiego",
+		"etiqueta" : "Acceso a riego",
+		"codigo" : "2.6.1.6"
+	},
+	{
+		"campo" : "isAgriculturaFamiliarCamp",
+		"etiqueta" : "Registro Agricultura Familiar y Campesina",
+		"codigo" : "2.6.1.7"
+	},
+	{
+		"campo" : "isMaquinaria",
+		"etiqueta" : "Maquinaria",
+		"codigo" : "2.6.1.8"
+	},
+	{
+		"campo" : "isInfraestructura",
+		"etiqueta" : "Infraestructura",
+		"codigo" : "2.6.1.9"
+	},
+	{
+		"campo" : "isEspacioComercio",
+		"etiqueta" : "Espacios comercializar (fìsicos o virtuales)",
+		"codigo" : "2.6.1.10"
+	},
+	{
+		"campo" : "isCredito",
+		"etiqueta" : "Crédito",
+		"codigo" : "2.6.1.11"
+	},
+	{
+		"campo" : "isOtroBeneficioEstado",
+		"etiqueta" : "Otro",
+		"codigo" : "2.6.1.12"
+	},
+	{
+		"campo" : "otroBeneficioEstado",
+		"etiqueta" : "Otro Especifique",
+		"codigo" : "2.6.1.12.1"
+	},
+	{
+		"campo" : "isNinguno",
+		"etiqueta" : "Ninguno",
+		"codigo" : "2.6.1.13"
+	},
+	{
+		"campo" : "isPerteneceAsociacionCoop",
+		"etiqueta" : "¿La persona productora pertenece a alguna cooperativa o asociación con fines agropecuarios?",
+		"codigo" : "2.7.1"
+	},
+	{
+		"campo" : "tipoDeMiembro",
+		"etiqueta" : "En caso de una respuesta afirmativa indique:",
+		"codigo" : "2.7.2"
+	},
+	{
+		"campo" : "nombreAsociacionCoop",
+		"etiqueta" : "Nombre cooperativa o asociación",
+		"codigo" : "2.7.2.1"
+	},
+	{
+		"campo" : "respuestaNegativaMiembro",
+		"etiqueta" : "En caso de una respuesta negativa, indique la razón:",
+		"codigo" : "2.7.3"
+	},
+	{
+		"campo" : "isCultivoEnTerrenos",
+		"etiqueta" : "¿Al día de HOY, la persona productora (PP) tiene cultivos en los terrenos que corresponden a esta entrevista?",
+		"codigo" : "3.1.1"
+	},
+	{
+		"campo" : "nombreCultivo",
+		"etiqueta" : "Nombre del cultivo",
+		"codigo" : "3.1.1.2.1"
+	},
+	{
+		"campo" : "otroNombreCultivo",
+		"etiqueta" : "Otro nombre del cultivo",
+		"codigo" : "3.1.1.2.2"
+	},
+	{
+		"campo" : "superficiePlantadaUnidad",
+		"etiqueta" : "Unidad de superficie plantada\/sembrada",
+		"codigo" : "3.1.1.3.1"
+	},
+	{
+		"campo" : "superficiePlantada",
+		"etiqueta" : "Superficie plantada\/sembrada",
+		"codigo" : "3.1.1.3.2"
+	},
+	{
+		"campo" : "superficieRiegoUnidad",
+		"etiqueta" : "Unidad de superficie de riego",
+		"codigo" : "3.1.1.4.1"
+	},
+	{
+		"campo" : "superficieRiego",
+		"etiqueta" : "Superficie Riego",
+		"codigo" : "3.1.1.4.2"
+	},
+	{
+		"campo" : "metodoDeRiego",
+		"etiqueta" : "Principal método de riego.",
+		"codigo" : "3.1.1.5"
+	},
+	{
+		"campo" : "cultivoAsociado",
+		"etiqueta" : "El cultivo está:",
+		"codigo" : "3.1.1.6"
+	},
+	{
+		"campo" : "formaCultivar",
+		"etiqueta" : "Cultivado a:",
+		"codigo" : "3.1.1.7"
+	},
+	{
+		"campo" : "isUsoMaterialVegetativo",
+		"etiqueta" : "¿Utilizó material vegetativo certificado?",
+		"codigo" : "3.1.1.8"
+	},
+	{
+		"campo" : "isUsoSemillaNativaCampesina",
+		"etiqueta" : "¿Utilizó semillas nativas o campesinas?",
+		"codigo" : "3.1.1.9"
+	},
+	{
+		"campo" : "isUsoFertilizanteOrganico",
+		"etiqueta" : "¿Utilizó fertilizantes ORGÁNICOS?",
+		"codigo" : "3.1.1.10"
+	},
+	{
+		"campo" : "isUsoFertilizanteQuimico",
+		"etiqueta" : "¿Utilizó fertilizantes SINTÉTICO\/QUÍMICO?",
+		"codigo" : "3.1.1.11"
+	},
+	{
+		"campo" : "sacosDeUreaUsado",
+		"etiqueta" : "¿Cuántos sacos de ÚREA utilizó?",
+		"codigo" : "3.1.1.12"
+	},
+	{
+		"campo" : "isControlPlagasOrganico",
+		"etiqueta" : "El control de plagas fue con insumos ORGANICOS",
+		"codigo" : "3.1.1.13"
+	},
+	{
+		"campo" : "isControlPlagasQuimico",
+		"etiqueta" : "El control de plagas fue con insumos SINTETICO\/QUIMICO",
+		"codigo" : "3.1.1.14"
+	},
+	{
+		"campo" : "isCertificacionOrganica",
+		"etiqueta" : "¿Cuenta con una CERTIFICACIÓN ORGÁNICA?",
+		"codigo" : "3.1.1.15"
+	},
+	{
+		"campo" : "isSeguroAgricola",
+		"etiqueta" : "¿Tiene SEGURO AGRÍCOLA?",
+		"codigo" : "3.1.1.16"
+	},
+	{
+		"campo" : "isLlevaRegistroProduccion",
+		"etiqueta" : "¿Lleva un registro de la producción?",
+		"codigo" : "3.1.1.17"
+	},
+	{
+		"campo" : "isPoseeEspeciesForestales",
+		"etiqueta" : "Al día de HOY,¿La persona productora (PP) posee especies forestales bajo un sistema en monocultivo en los terrenos que corresponden a esta entrevista?",
+		"codigo" : "3.2.1"
+	},
+	{
+		"campo" : "nombreEspecieForestal",
+		"etiqueta" : "Nombre de la especie forestal",
+		"codigo" : "3.2.3.2"
+	},
+	{
+		"campo" : "otroNombreEspecieForestal",
+		"etiqueta" : "Otro nombre de la especie forestal",
+		"codigo" : "3.2.3.2.1"
+	},
+	{
+		"campo" : "edadEspecieForestal",
+		"etiqueta" : "Edad de la especie forestal (años)",
+		"codigo" : "3.2.4"
+	},
+	{
+		"campo" : "superficiePlantadaUnidad",
+		"etiqueta" : "Unidad de superficie plantada",
+		"codigo" : "3.2.5.1"
+	},
+	{
+		"campo" : "superficiePlantada",
+		"etiqueta" : "Superficie plantada",
+		"codigo" : "3.2.5.2"
+	},
+	{
+		"campo" : "principalDestinoDeUso",
+		"etiqueta" : "Principal Destino o Uso.",
+		"codigo" : "3.2.6"
+	},
+	{
+		"campo" : "motosierra",
+		"etiqueta" : "Motosierra.",
+		"codigo" : "3.2.7.1"
+	},
+	{
+		"campo" : "tractorForestal",
+		"etiqueta" : "Tractor forestal (skidder).",
+		"codigo" : "3.2.7.2"
+	},
+	{
+		"campo" : "empacadoraForestal",
+		"etiqueta" : "Empacadora forestal (pack a back).",
+		"codigo" : "3.2.7.3"
+	},
+	{
+		"campo" : "otroMaquinariaEquipoAcceso",
+		"etiqueta" : "Otros",
+		"codigo" : "3.2.7.4"
+	},
+	{
+		"campo" : "otroMaquinariaEquipo",
+		"etiqueta" : "Otra maquinaria equipo nombre",
+		"codigo" : "3.2.7.5"
+	},
+	{
+		"campo" : "isPecuarioEnTerreno",
+		"etiqueta" : "Al día de HOY, ¿existen animales, infraestructura o equipos pecuarios en los terrenos que corresponden a esta entrevista?",
+		"codigo" : "4.1.1"
+	},
+	{
+		"campo" : "isBovinoEnTerreno",
+		"etiqueta" : "Al dia de HOY, ¿existe ganado bovino en los terrenos que corresponden a esta entrevista?",
+		"codigo" : "4.2.1"
+	},
+	{
+		"campo" : "isBovinoRegistroProduccion",
+		"etiqueta" : "¿Lleva un registro de la producción?",
+		"codigo" : "4.2.2"
+	},
+	{
+		"campo" : "terneros",
+		"etiqueta" : "TERNEROS (menor a 1 año)",
+		"codigo" : "4.2.3"
+	},
+	{
+		"campo" : "toretes",
+		"etiqueta" : "TORETES (entre 1 y 2 años)",
+		"codigo" : "4.2.4"
+	},
+	{
+		"campo" : "toros",
+		"etiqueta" : "TOROS (mas de 2 años)",
+		"codigo" : "4.2.5"
+	},
+	{
+		"campo" : "subtotalMachos",
+		"etiqueta" : "Subtotal machos",
+		"codigo" : "4.2.6"
+	},
+	{
+		"campo" : "terneras",
+		"etiqueta" : "TERNERAS (menor a 1 año)",
+		"codigo" : "4.2.7"
+	},
+	{
+		"campo" : "vaconas",
+		"etiqueta" : "VACONAS (entre 1 y 2 años)",
+		"codigo" : "4.2.8"
+	},
+	{
+		"campo" : "vacasEnProduccion",
+		"etiqueta" : "VACAS (>2 años) en produccion",
+		"codigo" : "4.2.9"
+	},
+	{
+		"campo" : "vacasSecas",
+		"etiqueta" : "VACAS (>2 años) secas",
+		"codigo" : "4.2.10"
+	},
+	{
+		"campo" : "subtotalHembras",
+		"etiqueta" : "Subtotal hembras",
+		"codigo" : "4.2.11"
+	},
+	{
+		"campo" : "totalGanado",
+		"etiqueta" : "Total (machos + hembras)",
+		"codigo" : "4.2.12"
+	},
+	{
+		"campo" : "propositoParaLechePropio",
+		"etiqueta" : "Propósito para LECHE Propio",
+		"codigo" : "4.2.13"
+	},
+	{
+		"campo" : "propositoParaCarnePropio",
+		"etiqueta" : "Propósito para CARNE Propio",
+		"codigo" : "4.2.14"
+	},
+	{
+		"campo" : "doblePropositoPropio",
+		"etiqueta" : "Doble propósito  Propio",
+		"codigo" : "4.2.15"
+	},
+	{
+		"campo" : "subtotalPropio",
+		"etiqueta" : "Subtotal PROPIOS",
+		"codigo" : "4.2.16"
+	},
+	{
+		"campo" : "propositoParaLecheAjeno",
+		"etiqueta" : "Propósito para LECHE  Ajeno",
+		"codigo" : "4.2.17"
+	},
+	{
+		"campo" : "propositoParaCarneAjeno",
+		"etiqueta" : "Propósito para CARNE Ajeno",
+		"codigo" : "4.2.18"
+	},
+	{
+		"campo" : "doblePropositoAjeno",
+		"etiqueta" : "Doble propósito  Ajeno",
+		"codigo" : "4.2.19"
+	},
+	{
+		"campo" : "subtotalAjenos",
+		"etiqueta" : "Subtotal AJENOS",
+		"codigo" : "4.2.20"
+	},
+	{
+		"campo" : "noSabeProposito",
+		"etiqueta" : "NO SABE EL PROPÓSITO",
+		"codigo" : "4.2.21"
+	},
+	{
+		"campo" : "totalGanadoProposito",
+		"etiqueta" : "Total  Ganado Proposito",
+		"codigo" : "4.2.22"
+	},
+	{
+		"campo" : "isVacaOrdeniadaAyer",
+		"etiqueta" : "¿El dia de ayer, las vacas fueron ordeñadas?",
+		"codigo" : "4.2.23"
+	},
+	{
+		"campo" : "litrosLecheObtenido",
+		"etiqueta" : "¿Cuántos litros de leche obtuvo en total?",
+		"codigo" : "4.2.24"
+	},
+	{
+		"campo" : "principalFormaReproduccion",
+		"etiqueta" : "Durante el año anterior, ¿cual fue la principal forma de reproduccion del ganado bovino?",
+		"codigo" : "4.2.25"
+	},
+	{
+		"campo" : "isVacunaBrucelosis",
+		"etiqueta" : "Brucelosis",
+		"codigo" : "4.2.26.1"
+	},
+	{
+		"campo" : "isVacunaCarbunco",
+		"etiqueta" : "Carbunco (carbón)",
+		"codigo" : "4.2.26.2"
+	},
+	{
+		"campo" : "isVacunaFiebreAftosa",
+		"etiqueta" : "Fiebre aftosa",
+		"codigo" : "4.2.26.3"
+	},
+	{
+		"campo" : "isVacunaIBR",
+		"etiqueta" : "IBR (Rinotraqueitis infecciosa bovina)",
+		"codigo" : "4.2.26.4"
+	},
+	{
+		"campo" : "isVacunaPapilomatosisBovina",
+		"etiqueta" : "Papilomatosis bovina (bubas, verrugas)",
+		"codigo" : "4.2.26.5"
+	},
+	{
+		"campo" : "isNingunaVacuna",
+		"etiqueta" : "Ninguna",
+		"codigo" : "4.2.26.6"
+	},
+	{
+		"campo" : "isNoSabeVacuna",
+		"etiqueta" : "No sabe\/no responde",
+		"codigo" : "4.2.26.7"
+	},
+	{
+		"campo" : "isOtraVacuna",
+		"etiqueta" : "Otra vacuna",
+		"codigo" : "4.2.26.8"
+	},
+	{
+		"campo" : "otraVacuna",
+		"etiqueta" : "Otra",
+		"codigo" : "4.2.26.8.1"
+	},
+	{
+		"campo" : "principalProduccionGanado",
+		"etiqueta" : "Durante el año anterior, ¿cual fue el principal sistema de produccion del ganado?",
+		"codigo" : "4.2.27"
+	},
+	{
+		"campo" : "ordeniadora",
+		"etiqueta" : "Ordeñadora.",
+		"codigo" : "4.2.28.1"
+	},
+	{
+		"campo" : "tanqueEnfriamiento",
+		"etiqueta" : "Tanque de enfriamiento.",
+		"codigo" : "4.2.28.2"
+	},
+	{
+		"campo" : "isDescansoAlimentoBovino",
+		"etiqueta" : "¿Dispone de infraestructura para descanso, alimentacion o manejo del ganado bovino?",
+		"codigo" : "4.2.29"
+	},
+	{
+		"campo" : "numeroGalpones",
+		"etiqueta" : "Número de galpones:",
+		"codigo" : "4.2.29.1"
+	},
+	{
+		"campo" : "capacidadTotalExplotacion",
+		"etiqueta" : "Capacidad total de la explotación:",
+		"codigo" : "4.2.29.2"
+	},
+	{
+		"campo" : "isExisteGanadoPorcino",
+		"etiqueta" : "Al día de HOY, ¿existe ganado porcino en los terrenos que corresponden a esta entrevista?",
+		"codigo" : "4.3.1"
+	},
+	{
+		"campo" : "isLlevaRegistroPorcino",
+		"etiqueta" : "¿Lleva un registro de la producción?",
+		"codigo" : "4.3.2"
+	},
+	{
+		"campo" : "menos2MesMachoPorcino",
+		"etiqueta" : "macho menos de 2 meses",
+		"codigo" : "4.3.3.1"
+	},
+	{
+		"campo" : "mas2MesMachoPorcino",
+		"etiqueta" : "macho mas de 2 meses",
+		"codigo" : "4.3.3.2"
+	},
+	{
+		"campo" : "totalMachoPorcino",
+		"etiqueta" : "machos TOTAL",
+		"codigo" : "4.3.3.3"
+	},
+	{
+		"campo" : "reproductorMachoPorcino",
+		"etiqueta" : "Machos Del total, ¿cuántos son reproductores?",
+		"codigo" : "4.3.3.4"
+	},
+	{
+		"campo" : "propioMachoPorcino",
+		"etiqueta" : "Machos Del total, ¿cuántos son propios?",
+		"codigo" : "4.3.3.5"
+	},
+	{
+		"campo" : "menos2MesesHembrasPorcino",
+		"etiqueta" : "hembra menos de 2 meses",
+		"codigo" : "4.3.3.6"
+	},
+	{
+		"campo" : "mas2MesHembraPorcino",
+		"etiqueta" : "hembra mas de 2 meses",
+		"codigo" : "4.3.3.7"
+	},
+	{
+		"campo" : "totalHembraPorcino",
+		"etiqueta" : "Hembras porcino total",
+		"codigo" : "4.3.3.8"
+	},
+	{
+		"campo" : "reproductorHembraPorcino",
+		"etiqueta" : "Hembras Del total, ¿cuántos son reproductores?",
+		"codigo" : "4.3.3.9"
+	},
+	{
+		"campo" : "propioHembraPorcino",
+		"etiqueta" : "Hembras Del total, ¿cuántos son propios?",
+		"codigo" : "4.3.3.10"
+	},
+	{
+		"campo" : "fuenteReprodruccionPorcina",
+		"etiqueta" : "Durante el año anterior, ¿cuál fue la principal forma de reproducción del ganado porcino?",
+		"codigo" : "4.3.4"
+	},
+	{
+		"campo" : "isPestePorcinaClasica",
+		"etiqueta" : "Peste porcina clásica (PPC)",
+		"codigo" : "4.3.5.1"
+	},
+	{
+		"campo" : "isColibacilosisDiarrea",
+		"etiqueta" : "Colibacilosis (diarrea)",
+		"codigo" : "4.3.5.2"
+	},
+	{
+		"campo" : "isPasteurellaNeumonia",
+		"etiqueta" : "Pasteurella (neumonía)",
+		"codigo" : "4.3.5.3"
+	},
+	{
+		"campo" : "isNeumoniaPorcinaEnzootica",
+		"etiqueta" : "Neumonía Porcina Enzootica (tos)",
+		"codigo" : "4.3.5.4"
+	},
+	{
+		"campo" : "isParvovirusMoquera",
+		"etiqueta" : "Parvovirus-leptospirosis-erisipela (moquera)",
+		"codigo" : "4.3.5.5"
+	},
+	{
+		"campo" : "isFiebreAftosa",
+		"etiqueta" : "Fiebre aftosa",
+		"codigo" : "4.3.5.6"
+	},
+	{
+		"campo" : "isOtra",
+		"etiqueta" : "Otras",
+		"codigo" : "4.3.5.7"
+	},
+	{
+		"campo" : "isNinguna",
+		"etiqueta" : "Ninguna",
+		"codigo" : "4.3.5.8"
+	},
+	{
+		"campo" : "isNoSabeNoResponde",
+		"etiqueta" : "No sabe\/no responde",
+		"codigo" : "4.3.5.9"
+	},
+	{
+		"campo" : "isDescansoAlimentoPorcino",
+		"etiqueta" : "¿Dispone de infraestructura para descanso, alimentación o manejo del ganado porcino?",
+		"codigo" : "4.3.6"
+	},
+	{
+		"campo" : "galponExistentePorcino",
+		"etiqueta" : "¿Cuántos galpones existen?",
+		"codigo" : "4.3.6.1"
+	},
+	{
+		"campo" : "capacidadExplotacionCerdos",
+		"etiqueta" : "¿Cuál es la máxima capacidad de la explotación en número de cerdos?",
+		"codigo" : "4.3.6.2"
+	},
+	{
+		"campo" : "isPoseePollo",
+		"etiqueta" : "Al día de HOY, ¿la persona productora (PP) posee pollos de traspatio o de plantel?",
+		"codigo" : "4.4.1"
+	},
+	{
+		"campo" : "isLlevaRegistroPollo",
+		"etiqueta" : "¿Lleva un registro de la producción?",
+		"codigo" : "4.4.2"
+	},
+	{
+		"campo" : "isNewcastleEnfermedad",
+		"etiqueta" : "Newcastle (parálisis)",
+		"codigo" : "4.4.3.1"
+	},
+	{
+		"campo" : "isSalmonellaEnfermedad",
+		"etiqueta" : "Salmonella (diarrea)",
+		"codigo" : "4.4.3.2"
+	},
+	{
+		"campo" : "isGumboroEnfermedad",
+		"etiqueta" : "Gumboro (plumas erizadas)",
+		"codigo" : "4.4.3.3"
+	},
+	{
+		"campo" : "isTRTEnfermedad",
+		"etiqueta" : "TRT (cabeza hinchada)",
+		"codigo" : "4.4.3.4"
+	},
+	{
+		"campo" : "isBronquitisEnfermedad",
+		"etiqueta" : "Bronquitis (gripe)",
+		"codigo" : "4.4.3.5"
+	},
+	{
+		"campo" : "isMycoplasmaEnfermedad",
+		"etiqueta" : "Mycoplasma (mocos)",
+		"codigo" : "4.4.3.6"
+	},
+	{
+		"campo" : "isLlaringotraqueitisEnfermedad",
+		"etiqueta" : "Laringotraqueitis (tos y jadeo)",
+		"codigo" : "4.4.3.7"
+	},
+	{
+		"campo" : "isOtrasEnfermedad",
+		"etiqueta" : "Otra enfermedad",
+		"codigo" : "4.4.3.8"
+	},
+	{
+		"campo" : "otraEnfermedad",
+		"etiqueta" : "Otra enfermedad especifique",
+		"codigo" : "4.4.3.8.1"
+	},
+	{
+		"campo" : "isNingunaEnfermedad",
+		"etiqueta" : "Ninguna",
+		"codigo" : "4.4.3.9"
+	},
+	{
+		"campo" : "isPollosCorresponde",
+		"etiqueta" : "Los pollos corresponden a:",
+		"codigo" : "4.4.4"
+	},
+	{
+		"campo" : "numBroilers",
+		"etiqueta" : "Numero Broilers (engorde)",
+		"codigo" : "4.4.5.1"
+	},
+	{
+		"campo" : "numCiclosBroilers",
+		"etiqueta" : "No. Ciclos en el año anterior Broilers (engorde)",
+		"codigo" : "4.4.5.2"
+	},
+	{
+		"campo" : "numReproPesados",
+		"etiqueta" : "Numero Reproductoras pesadas",
+		"codigo" : "4.4.5.3"
+	},
+	{
+		"campo" : "numCiclosReproPesados",
+		"etiqueta" : "No. Ciclos en el año anterior Reproductoras pesadas",
+		"codigo" : "4.4.5.4"
+	},
+	{
+		"campo" : "numReproLivianos",
+		"etiqueta" : "Numero Reproductoras livianas",
+		"codigo" : "4.4.5.5"
+	},
+	{
+		"campo" : "numCiclosReproLivianos",
+		"etiqueta" : "No. Ciclos en el año anterior Reproductoras livianas",
+		"codigo" : "4.4.5.6"
+	},
+	{
+		"campo" : "numPonedoras",
+		"etiqueta" : "Numero Ponedoras",
+		"codigo" : "4.4.5.7"
+	},
+	{
+		"campo" : "numCiclosPonedoras",
+		"etiqueta" : "No. Ciclos en el año anterior Ponedoras",
+		"codigo" : "4.4.5.8"
+	},
+	{
+		"campo" : "numAvesTraspatio",
+		"etiqueta" : "En el caso de las aves de TRASPATIO, indique el numero de pollitos, pollitas, pollos, pollas, gallos y gallinas",
+		"codigo" : "4.4.6"
+	},
+	{
+		"campo" : "razonNoRegistro",
+		"etiqueta" : "Indique la razón:",
+		"codigo" : "4.4.7"
+	},
+	{
+		"campo" : "otraRazonNoRegistro",
+		"etiqueta" : "Otra",
+		"codigo" : "4.4.7.1"
+	},
+	{
+		"campo" : "galponesPollos",
+		"etiqueta" : "Indique el número de galpones:",
+		"codigo" : "4.4.8"
+	},
+	{
+		"campo" : "explotacionPollos",
+		"etiqueta" : "¿Cuál es la capacidad máxima de aves en la explotación?",
+		"codigo" : "4.4.9"
+	},
+	{
+		"campo" : "isGanadoOvino",
+		"etiqueta" : "Ganado ovino",
+		"codigo" : "4.5.1.1"
+	},
+	{
+		"campo" : "ganadoOvino",
+		"etiqueta" : "Ganado ovino cantidad",
+		"codigo" : "4.5.1.2"
+	},
+	{
+		"campo" : "isGanadoCaprino",
+		"etiqueta" : "Ganado caprino",
+		"codigo" : "4.5.1.3"
+	},
+	{
+		"campo" : "ganadoCaprino",
+		"etiqueta" : "Ganado caprino cantidad",
+		"codigo" : "4.5.1.4"
+	},
+	{
+		"campo" : "isGanadoCaballar",
+		"etiqueta" : "Ganado caballar",
+		"codigo" : "4.5.1.5"
+	},
+	{
+		"campo" : "ganadoCaballar",
+		"etiqueta" : "Ganado Caballar cantidad",
+		"codigo" : "4.5.1.6"
+	},
+	{
+		"campo" : "isGanadoMular",
+		"etiqueta" : "Ganado mular",
+		"codigo" : "4.5.1.7"
+	},
+	{
+		"campo" : "ganadoMular",
+		"etiqueta" : "Ganado Mular cantidad",
+		"codigo" : "4.5.1.8"
+	},
+	{
+		"campo" : "isAsnos",
+		"etiqueta" : "Asnos",
+		"codigo" : "4.5.1.9"
+	},
+	{
+		"campo" : "ganadoAsnos",
+		"etiqueta" : "Ganado Asnos cantidad",
+		"codigo" : "4.5.1.10"
+	},
+	{
+		"campo" : "isColmenasAbejasMeliferas",
+		"etiqueta" : "Colmenas -Abejas melíferas",
+		"codigo" : "4.5.1.11"
+	},
+	{
+		"campo" : "colmenasAbejasMeliferas",
+		"etiqueta" : "Colmenas Abejas Meliferas cantidad",
+		"codigo" : "4.5.1.12"
+	},
+	{
+		"campo" : "isColmenasAbejasMeliponas",
+		"etiqueta" : "Colmenas - Abejas melíponas",
+		"codigo" : "4.5.1.13"
+	},
+	{
+		"campo" : "colmenasAbejasMeliponas",
+		"etiqueta" : "Colmenas Abejas Meliponas cantidad",
+		"codigo" : "4.5.1.14"
+	},
+	{
+		"campo" : "isAlpacas",
+		"etiqueta" : "Alpacas",
+		"codigo" : "4.5.1.15"
+	},
+	{
+		"campo" : "alpacas",
+		"etiqueta" : "Alpacas cantidad",
+		"codigo" : "4.5.1.16"
+	},
+	{
+		"campo" : "isLlamas",
+		"etiqueta" : "Llamas",
+		"codigo" : "4.5.1.17"
+	},
+	{
+		"campo" : "llamas",
+		"etiqueta" : "Llamas cantidad",
+		"codigo" : "4.5.1.18"
+	},
+	{
+		"campo" : "isCuyes",
+		"etiqueta" : "Cuyes",
+		"codigo" : "4.5.1.19"
+	},
+	{
+		"campo" : "cuyes",
+		"etiqueta" : "Cuyes cantidad",
+		"codigo" : "4.5.1.20"
+	},
+	{
+		"campo" : "isConejos",
+		"etiqueta" : "Conejos",
+		"codigo" : "4.5.1.21"
+	},
+	{
+		"campo" : "conejos",
+		"etiqueta" : "Conejos cantidad",
+		"codigo" : "4.5.1.22"
+	},
+	{
+		"campo" : "isPavos",
+		"etiqueta" : "Pavos",
+		"codigo" : "4.5.1.23"
+	},
+	{
+		"campo" : "pavos",
+		"etiqueta" : "Pavos cantidad",
+		"codigo" : "4.5.1.24"
+	},
+	{
+		"campo" : "isAvestruces",
+		"etiqueta" : "Avestruces",
+		"codigo" : "4.5.1.25"
+	},
+	{
+		"campo" : "avestruces",
+		"etiqueta" : "Avestruces cantidad",
+		"codigo" : "4.5.1.26"
+	},
+	{
+		"campo" : "isCodornices",
+		"etiqueta" : "Codornices",
+		"codigo" : "4.5.1.27"
+	},
+	{
+		"campo" : "codornices",
+		"etiqueta" : "Codornices cantidad",
+		"codigo" : "4.5.1.28"
+	},
+	{
+		"campo" : "isPatos",
+		"etiqueta" : "Patos",
+		"codigo" : "4.5.1.29"
+	},
+	{
+		"campo" : "patos",
+		"etiqueta" : "Patos cantidad",
+		"codigo" : "4.5.1.30"
+	},
+	{
+		"campo" : "isOtrasEspecies",
+		"etiqueta" : "Otras especies",
+		"codigo" : "4.5.1.31.1"
+	},
+	{
+		"campo" : "otraEspecieNombre",
+		"etiqueta" : "Otras Especies nombre",
+		"codigo" : "4.5.1.31.2"
+	},
+	{
+		"campo" : "otrasEspecies",
+		"etiqueta" : "Otras Especies cantidad",
+		"codigo" : "4.5.1.32"
+	},
+	{
+		"campo" : "isIncorporaAbono",
+		"etiqueta" : "Incorporación de abonos orgánicos (compost, guano, rastrojos, abonos verdes, etc.)",
+		"codigo" : "5.1.1.1"
+	},
+	{
+		"campo" : "isEvitaErosion",
+		"etiqueta" : "Evitar erosión (terrazas, labranza mínima, labranza cero)",
+		"codigo" : "5.1.1.2"
+	},
+	{
+		"campo" : "isRotaCultivo",
+		"etiqueta" : "Rotación de cultivos",
+		"codigo" : "5.1.1.3"
+	},
+	{
+		"campo" : "isPastoreoRotativo",
+		"etiqueta" : "Pastoreo rotativo (solo si hay especies pecuarias)",
+		"codigo" : "5.1.1.4"
+	},
+	{
+		"campo" : "isNoRealizaMejora",
+		"etiqueta" : "No realizó o no realiza",
+		"codigo" : "5.1.1.5"
+	},
+	{
+		"campo" : "isOtraPracticaMejora",
+		"etiqueta" : "Otra Practica Mejora",
+		"codigo" : "5.1.1.6"
+	},
+	{
+		"campo" : "otraPracticaMejora",
+		"etiqueta" : "Otro especifique",
+		"codigo" : "5.1.1.6.1"
+	},
+	{
+		"campo" : "manejoResiduoAnimal",
+		"etiqueta" : "En el año anterior, ¿cómo manejó o trató principalmente los residuos de animales (estiércol, orina)?",
+		"codigo" : "5.1.2"
+	},
+	{
+		"campo" : "otroManejoResiduoAnimal",
+		"etiqueta" : "Otra manejo residuo animal especifique",
+		"codigo" : "5.1.2.1"
+	},
+	{
+		"campo" : "manejoResiduoAgricola",
+		"etiqueta" : "En el año anterior, ¿cuál fue el principal manejo que realizó con los residuos  agrícolas que se generaron en los terrenos en a esta entrevista?",
+		"codigo" : "5.1.3"
+	},
+	{
+		"campo" : "otroManejoResiduoAgricola",
+		"etiqueta" : "Otra manejo residuo agricola (rastrojo) especifique",
+		"codigo" : "5.1.3.1"
+	},
+	{
+		"campo" : "isTratamientoAgua",
+		"etiqueta" : "En caso de tener agua de riego. En el año anterior, ¿realizó tratamientos de aguas después de utilizarla en sus terrenos?",
+		"codigo" : "5.1.4"
+	},
+	{
+		"campo" : "manejoEnvase",
+		"etiqueta" : "En el año anterior, ¿cuál fue el principal manejo que realizó a los envases de los fertilizantes, plaguicidas y medicamentos veterinarios?",
+		"codigo" : "5.1.5"
+	},
+	{
+		"campo" : "manejoEnvaseOtro",
+		"etiqueta" : "Otro manejo envase, especifique",
+		"codigo" : "5.1.5.1"
+	},
+	{
+		"campo" : "isBodega",
+		"etiqueta" : "Bodega",
+		"codigo" : "6.1.1.1"
+	},
+	{
+		"campo" : "isSilo",
+		"etiqueta" : "Silo",
+		"codigo" : "6.1.1.2"
+	},
+	{
+		"campo" : "isEmpacador",
+		"etiqueta" : "Empacadora",
+		"codigo" : "6.1.1.3"
+	},
+	{
+		"campo" : "isReservorio",
+		"etiqueta" : "Reservorio",
+		"codigo" : "6.1.1.4"
+	},
+	{
+		"campo" : "isCuartoMaquinariaRiego",
+		"etiqueta" : "Cuarto de máquinas para riego",
+		"codigo" : "6.1.1.5"
+	},
+	{
+		"campo" : "isInvernadero",
+		"etiqueta" : "Invernadero",
+		"codigo" : "6.1.1.6"
+	},
+	{
+		"campo" : "isConstruccionSecado",
+		"etiqueta" : "Construcciòn secado\/fermentado",
+		"codigo" : "6.1.1.7"
+	},
+	{
+		"campo" : "isInfraestructuraNinguno",
+		"etiqueta" : "Ninguna Infraestructura",
+		"codigo" : "6.1.1.8"
+	},
+	{
+		"campo" : "isInfraestructuraOtra",
+		"etiqueta" : "Otra infraestructura",
+		"codigo" : "6.1.1.9"
+	},
+	{
+		"campo" : "infraestructuraOtra",
+		"etiqueta" : "Otra Infraestructura especifique",
+		"codigo" : "6.1.1.9.1"
+	},
+	{
+		"campo" : "isTerrenoAccedeRiego",
+		"etiqueta" : "De los terrenos que corresponden a esta entrevista, ¿al menos uno de ellos accede a riego?",
+		"codigo" : "6.2.1"
+	},
+	{
+		"campo" : "fuenteAguaRiego",
+		"etiqueta" : "¿De dónde obtiene el agua para riego?",
+		"codigo" : "6.2.2"
+	},
+	{
+		"campo" : "sistemaAguaRiego",
+		"etiqueta" : "El agua de riego disponible pertenece a un sistema:",
+		"codigo" : "6.2.3"
+	},
+	{
+		"campo" : "tractorRueda",
+		"etiqueta" : "Tractor de rueda",
+		"codigo" : "6.3.1.1"
+	},
+	{
+		"campo" : "tractorJardin",
+		"etiqueta" : "Tractor de jardín",
+		"codigo" : "6.3.1.2"
+	},
+	{
+		"campo" : "tractorOruga",
+		"etiqueta" : "Tractor de oruga",
+		"codigo" : "6.3.1.3"
+	},
+	{
+		"campo" : "motocultor",
+		"etiqueta" : "Motocultor",
+		"codigo" : "6.3.1.4"
+	},
+	{
+		"campo" : "bombaEstacionariaFumiga",
+		"etiqueta" : "Bomba estacionaria de fumigación",
+		"codigo" : "6.3.1.5"
+	},
+	{
+		"campo" : "plantaElectricaTermica",
+		"etiqueta" : "Plantas eléctricas o térmicas",
+		"codigo" : "6.3.1.6"
+	},
+	{
+		"campo" : "secadora",
+		"etiqueta" : "Secadora",
+		"codigo" : "6.3.1.7"
+	},
+	{
+		"campo" : "motoguadania",
+		"etiqueta" : "Motoguadaña",
+		"codigo" : "6.3.1.8"
+	},
+	{
+		"campo" : "arado",
+		"etiqueta" : "Arado",
+		"codigo" : "6.3.1.9"
+	},
+	{
+		"campo" : "cosechadora",
+		"etiqueta" : "Cosechadora",
+		"codigo" : "6.3.1.10"
+	},
+	{
+		"campo" : "carreton",
+		"etiqueta" : "Carretón",
+		"codigo" : "6.3.1.11"
+	},
+	{
+		"campo" : "desgranadora",
+		"etiqueta" : "Desgranadora",
+		"codigo" : "6.3.1.12"
+	},
+	{
+		"campo" : "empacadora",
+		"etiqueta" : "Empacadora",
+		"codigo" : "6.3.1.13"
+	},
+	{
+		"campo" : "ensiladora",
+		"etiqueta" : "Ensiladora",
+		"codigo" : "6.3.1.14"
+	},
+	{
+		"campo" : "enfardadora",
+		"etiqueta" : "Enfardadora",
+		"codigo" : "6.3.1.15"
+	},
+	{
+		"campo" : "fangueadora",
+		"etiqueta" : "Fangueadora",
+		"codigo" : "6.3.1.16"
+	},
+	{
+		"campo" : "fertilizadora",
+		"etiqueta" : "Fertilizadora",
+		"codigo" : "6.3.1.17"
+	},
+	{
+		"campo" : "fumigadora",
+		"etiqueta" : "Fumigadora",
+		"codigo" : "6.3.1.18"
+	},
+	{
+		"campo" : "romplow",
+		"etiqueta" : "Romplow",
+		"codigo" : "6.3.1.19"
+	},
+	{
+		"campo" : "rastra",
+		"etiqueta" : "Rastra",
+		"codigo" : "6.3.1.20"
+	},
+	{
+		"campo" : "rotocultor",
+		"etiqueta" : "Rotocultor",
+		"codigo" : "6.3.1.21"
+	},
+	{
+		"campo" : "sembradora",
+		"etiqueta" : "Sembradora",
+		"codigo" : "6.3.1.22"
+	},
+	{
+		"campo" : "segadora",
+		"etiqueta" : "Segadora",
+		"codigo" : "6.3.1.23"
+	},
+	{
+		"campo" : "subsoladora",
+		"etiqueta" : "Subsoladora",
+		"codigo" : "6.3.1.24"
+	},
+	{
+		"campo" : "surcadora",
+		"etiqueta" : "Surcadora",
+		"codigo" : "6.3.1.25"
+	},
+	{
+		"campo" : "trilladora",
+		"etiqueta" : "Trilladora",
+		"codigo" : "6.3.1.26"
+	},
+	{
+		"campo" : "bombaAgua",
+		"etiqueta" : "Bomba de agua",
+		"codigo" : "6.3.1.27"
+	},
+	{
+		"campo" : "bombaMochila",
+		"etiqueta" : "Bomba de mochila",
+		"codigo" : "6.3.1.28"
+	},
+	{
+		"campo" : "bombaMochilaMotor",
+		"etiqueta" : "Bomba de mochila con motor",
+		"codigo" : "6.3.1.29"
+	},
+	{
+		"campo" : "autoconsumoAgricola",
+		"etiqueta" : "Autoconsumo Agrícola",
+		"codigo" : "7.1.1.1.1"
+	},
+	{
+		"campo" : "autoconsumoBovina",
+		"etiqueta" : "Autoconsumo Bovina",
+		"codigo" : "7.1.1.1.2"
+	},
+	{
+		"campo" : "autoconsumoPorcicola",
+		"etiqueta" : "Autoconsumo Porcícola",
+		"codigo" : "7.1.1.1.3"
+	},
+	{
+		"campo" : "autoconsumoAvicola",
+		"etiqueta" : "Autoconsumo Avícola",
+		"codigo" : "7.1.1.1.4"
+	},
+	{
+		"campo" : "autoconsumoOtrasAves",
+		"etiqueta" : "Autoconsumo Otras aves",
+		"codigo" : "7.1.1.1.5"
+	},
+	{
+		"campo" : "autoconsumoOvinoCaprino",
+		"etiqueta" : "Autoconsumo Ovino\/Caprino",
+		"codigo" : "7.1.1.1.6"
+	},
+	{
+		"campo" : "autoconsumoCuyesConejos",
+		"etiqueta" : "Autoconsumo Cuyes\/Conejos",
+		"codigo" : "7.1.1.1.7"
+	},
+	{
+		"campo" : "autoconsumoApicola",
+		"etiqueta" : "Autoconsumo Apicola",
+		"codigo" : "7.1.1.1.8"
+	},
+	{
+		"campo" : "autoconsumoForestal",
+		"etiqueta" : "Autoconsumo Forestal",
+		"codigo" : "7.1.1.1.9"
+	},
+	{
+		"campo" : "compradorAgricola",
+		"etiqueta" : "Comprador Agrícola",
+		"codigo" : "7.1.1.2.1"
+	},
+	{
+		"campo" : "compradorBovina",
+		"etiqueta" : "Comprador Bovina",
+		"codigo" : "7.1.1.2.2"
+	},
+	{
+		"campo" : "compradorPorcicola",
+		"etiqueta" : "Comprador Porcícola",
+		"codigo" : "7.1.1.2.3"
+	},
+	{
+		"campo" : "compradorAvicola",
+		"etiqueta" : "Comprador Avícola",
+		"codigo" : "7.1.1.2.4"
+	},
+	{
+		"campo" : "compradorOtrasAves",
+		"etiqueta" : "Comprador Otras aves",
+		"codigo" : "7.1.1.2.5"
+	},
+	{
+		"campo" : "compradorOvinoCaprino",
+		"etiqueta" : "Comprador Ovino\/Caprino",
+		"codigo" : "7.1.1.2.6"
+	},
+	{
+		"campo" : "compradorCuyesConejos",
+		"etiqueta" : "Comprador Cuyes\/Conejos",
+		"codigo" : "7.1.1.2.7"
+	},
+	{
+		"campo" : "compradorApicola",
+		"etiqueta" : "Comprador Apicola",
+		"codigo" : "7.1.1.2.8"
+	},
+	{
+		"campo" : "compradorForestal",
+		"etiqueta" : "Comprador Forestal",
+		"codigo" : "7.1.1.2.9"
+	},
+	{
+		"campo" : "sitioAgricola",
+		"etiqueta" : "Sitio Agrícola",
+		"codigo" : "7.1.1.3.1"
+	},
+	{
+		"campo" : "sitioBovina",
+		"etiqueta" : "Sitio Bovina",
+		"codigo" : "7.1.1.3.2"
+	},
+	{
+		"campo" : "sitioPorcicola",
+		"etiqueta" : "Sitio Porcícola",
+		"codigo" : "7.1.1.3.3"
+	},
+	{
+		"campo" : "sitioAvicola",
+		"etiqueta" : "Sitio Avícola",
+		"codigo" : "7.1.1.3.4"
+	},
+	{
+		"campo" : "sitioOtrasAves",
+		"etiqueta" : "Sitio Otras aves",
+		"codigo" : "7.1.1.3.5"
+	},
+	{
+		"campo" : "sitioOvinoCaprino",
+		"etiqueta" : "Sitio Ovino\/Caprino",
+		"codigo" : "7.1.1.3.6"
+	},
+	{
+		"campo" : "sitioCuyesConejos",
+		"etiqueta" : "Sitio Cuyes\/Conejos",
+		"codigo" : "7.1.1.3.7"
+	},
+	{
+		"campo" : "sitioApicola",
+		"etiqueta" : "Sitio Apicola",
+		"codigo" : "7.1.1.3.8"
+	},
+	{
+		"campo" : "sitioForestal",
+		"etiqueta" : "Sitio Forestal",
+		"codigo" : "7.1.1.3.9"
+	},
+	{
+		"campo" : "isExtensionAgropecuaria",
+		"etiqueta" : "Durante el último año, ¿la persona productora (PP) recibió algún tipo de extensión agropecuaria?",
+		"codigo" : "7.2.1"
+	},
+	{
+		"campo" : "extencionAgricolaRecibida",
+		"etiqueta" : "Durante el último año, ¿cual considera la principal extensión agrícola recibida?",
+		"codigo" : "7.2.1.1"
+	},
+	{
+		"campo" : "extencionAgricolaInstitucion",
+		"etiqueta" : "¿Cuál fue la principal institución de la que recibió la extensión agropecuaria?",
+		"codigo" : "7.2.1.2.1"
+	},
+	{
+		"campo" : "otraExtencionAgricolaInstitucion",
+		"etiqueta" : "Otra institucion especifique",
+		"codigo" : "7.2.1.2.2"
+	},
+	{
+		"campo" : "necesidadConocimientos",
+		"etiqueta" : "Para extensión rural, seleccione el tema de mayor necesidad de conocimientos.",
+		"codigo" : "7.2.2"
+	},
+	{
+		"campo" : "otraNecesidadConocimientos",
+		"etiqueta" : "Otra mayor nesesidad especifique",
+		"codigo" : "7.2.2.1"
+	},
+	{
+		"campo" : "isGestionFinanciamiento",
+		"etiqueta" : "Durante el último año, ¿se realizó alguna gestión para obtener un FINANCIAMIENTO (préstamo o crédito) para la actividad agrícola, apícola, silvícola, fungicultura, pecuaria o forestal para los terrenos de esta entrevista?",
+		"codigo" : "7.3.1"
+	},
+	{
+		"campo" : "isPrestamoGestiono",
+		"etiqueta" : "¿Obtuvo el préstamo que gestiónó?",
+		"codigo" : "7.3.1.1"
+	},
+	{
+		"campo" : "prestamoPersona",
+		"etiqueta" : "¿Quién obtuvo el préstamo?",
+		"codigo" : "7.3.1.1.1"
+	},
+	{
+		"campo" : "prestamoFuente",
+		"etiqueta" : "¿Cuál fue la principal fuente de préstamo?",
+		"codigo" : "7.3.1.1.2"
+	},
+	{
+		"campo" : "otroPrestamoFuente",
+		"etiqueta" : "Otra fuente, especifique",
+		"codigo" : "7.3.1.1.2.1"
+	},
+	{
+		"campo" : "prestamoDestino",
+		"etiqueta" : "¿El préstamo lo solicitó PRINCIPALMENTE para?",
+		"codigo" : "7.3.1.1.3.1"
+	},
+	{
+		"campo" : "otroPrestamoDestino",
+		"etiqueta" : "Otro especifique",
+		"codigo" : "7.3.1.1.3.2"
+	},
+	{
+		"campo" : "prestamoNegacion",
+		"etiqueta" : "¿Cuál fue la razón por la que no le dieron el préstamo?",
+		"codigo" : "7.3.1.1.4"
+	},
+	{
+		"campo" : "otroPrestamoNegacion",
+		"etiqueta" : "Otra razon, especifique",
+		"codigo" : "7.3.1.1.4.1"
+	},
+	{
+		"campo" : "prestamoRazonNoGestiono",
+		"etiqueta" : "¿Cuál fue la razón principal por la que no gestionó un préstamo?",
+		"codigo" : "7.3.1.2"
+	},
+	{
+		"campo" : "otraRazonNoGestionoPrestamo",
+		"etiqueta" : "Otra razon especifique",
+		"codigo" : "7.3.1.2.1"
+	},
+	{
+		"campo" : "permanenteHombreNumero",
+		"etiqueta" : "HOMBRES Numero de personas",
+		"codigo" : "8.1.1.1"
+	},
+	{
+		"campo" : "permanenteHombreSalario",
+		"etiqueta" : "HOMBRES Salario promedio por un mes de trabajo",
+		"codigo" : "8.1.1.1.1"
+	},
+	{
+		"campo" : "permanenteMujerNumero",
+		"etiqueta" : "MUJERES Numero de personas",
+		"codigo" : "8.1.1.2"
+	},
+	{
+		"campo" : "permanenteMujerSalario",
+		"etiqueta" : "MUJERES Salario promedio por un mes de trabajo",
+		"codigo" : "8.1.1.2.1"
+	},
+	{
+		"campo" : "ocasionalHombreNumero",
+		"etiqueta" : "Hombres Numero de personas",
+		"codigo" : "8.1.2.1"
+	},
+	{
+		"campo" : "isHombrePagoEfectivo",
+		"etiqueta" : "Hombres  ¿El pago fue en efectivo?",
+		"codigo" : "8.1.2.1.1"
+	},
+	{
+		"campo" : "ocacionalHombreSalario",
+		"etiqueta" : "Hombres Salario promedio por una jornada de trabajo ocasional",
+		"codigo" : "8.1.2.1.1.1"
+	},
+	{
+		"campo" : "ocasionalMujerNumero",
+		"etiqueta" : "Mujeres Numero de personas",
+		"codigo" : "8.1.2.2"
+	},
+	{
+		"campo" : "isMujerPagoEfectivo",
+		"etiqueta" : "Mujeres  ¿El pago fue en efectivo?",
+		"codigo" : "8.1.2.2.1"
+	},
+	{
+		"campo" : "ocacionalMujerSalario",
+		"etiqueta" : "Mujeres Salario promedio por una jornada de trabajo ocasional",
+		"codigo" : "8.1.2.2.1.1"
+	},
+	{
+		"campo" : "noHogar",
+		"etiqueta" : "No. Persona",
+		"codigo" : "8.2.1.1"
+	},
+	{
+		"campo" : "primerNombre",
+		"etiqueta" : "Primer Nombre",
+		"codigo" : "8.2.1.2"
+	},
+	{
+		"campo" : "primerApellido",
+		"etiqueta" : "Primer Apellido",
+		"codigo" : "8.2.1.3"
+	},
+	{
+		"campo" : "tipoIdentificacion",
+		"etiqueta" : "Tipo Identificacion de persona productora",
+		"codigo" : "8.2.1.4"
+	},
+	{
+		"campo" : "identificacion",
+		"etiqueta" : "Cédula de Ciudadanía\/Pasaporte (obligatorio solo para la PP)",
+		"codigo" : "8.2.1.4.1"
+	},
+	{
+		"campo" : "relacionPersonaProd",
+		"etiqueta" : "Relación de parentesco con la persona productora.",
+		"codigo" : "8.2.1.5"
+	},
+	{
+		"campo" : "manejoTerrenos",
+		"etiqueta" : "Indique la PRINCIPAL decision sobre el manejo de los terrenos que corresponden a esta entrevista.",
+		"codigo" : "8.2.1.6"
+	},
+	{
+		"campo" : "edad",
+		"etiqueta" : "Edad (años)",
+		"codigo" : "8.2.1.7"
+	},
+	{
+		"campo" : "genero",
+		"etiqueta" : "Genero",
+		"codigo" : "8.2.1.8"
+	},
+	{
+		"campo" : "autoidentificacion",
+		"etiqueta" : "Auto-identificación.",
+		"codigo" : "8.2.1.9"
+	},
+	{
+		"campo" : "nivelInstruccion",
+		"etiqueta" : "Nivel - Nivel de instrucción más avanzado que cursó y el año más alto que APROBÓ.",
+		"codigo" : "8.2.1.10.1"
+	},
+	{
+		"campo" : "anioMasAltoAprobado",
+		"etiqueta" : "Año aprobado",
+		"codigo" : "8.2.1.10.2"
+	},
+	{
+		"campo" : "numeroHorasSemanales",
+		"etiqueta" : "Número de horas semanales",
+		"codigo" : "8.2.1.11.1"
+	},
+	{
+		"campo" : "isFueRemunerado",
+		"etiqueta" : "¿Fue remunerado?",
+		"codigo" : "8.2.1.11.2"
+	},
+	{
+		"campo" : "horasOtrasResponsabilidades",
+		"etiqueta" : "Tiempo para OTRAS RESPONSABILI\r\nDADES ¿Cuántas horas a la semana le dedicó al trabajo de organización comunitaria o voluntaria",
+		"codigo" : "8.2.1.12"
+	},
+	{
+		"campo" : "isInformanteProductor",
+		"etiqueta" : "¿La persona productora fue quien entregó la información?",
+		"codigo" : "9.1.1"
+	},
+	{
+		"campo" : "primerNombre",
+		"etiqueta" : "Primer nombre",
+		"codigo" : "9.1.2.1"
+	},
+	{
+		"campo" : "segundoNombre",
+		"etiqueta" : "Segundo nombre:",
+		"codigo" : "9.1.2.2"
+	},
+	{
+		"campo" : "primerApellido",
+		"etiqueta" : "Primer apellido:",
+		"codigo" : "9.1.2.3"
+	},
+	{
+		"campo" : "segundoApellido",
+		"etiqueta" : "Segundo apellido:",
+		"codigo" : "9.1.2.4"
+	},
+	{
+		"campo" : "informanteTelefono",
+		"etiqueta" : "Indicar el número telefónico celular:",
+		"codigo" : "9.1.3"
+	},
+	{
+		"campo" : "informanteRelacion",
+		"etiqueta" : "¿Cuál es la relación del informante calificado con la persona productora?.",
+		"codigo" : "9.1.4"
+	},
+	{
+		"campo" : "longitud",
+		"etiqueta" : "Longitud",
+		"codigo" : "11.1"
+	},
+	{
+		"campo" : "latitud",
+		"etiqueta" : "Latitud",
+		"codigo" : "11.2"
+	},
+	{
+		"campo" : "altitud",
+		"etiqueta" : "Altitud",
+		"codigo" : "11.3"
+	},
+	{
+		"campo" : "estadoBoleta",
+		"etiqueta" : "Estado Boleta",
+		"codigo" : "Estado"
+	}
+]}
