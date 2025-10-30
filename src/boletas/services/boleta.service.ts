@@ -1,10 +1,8 @@
 import { HttpException, HttpStatus, Injectable } from "@nestjs/common";
 import { InjectRepository } from "@nestjs/typeorm";
 import { Repository } from "typeorm";
-import { Parametros } from "utils/parametros";
-import { BoletaDto } from "../dto/boleta.dto";
+import { Parametros } from "../../utils/parametros";
 import { BoletaEntity } from "../entities/boleta.entity";
-import { GenerarCodigoUtil } from "boletas/utils/generar.codigo.utils";
 
 /**
  * Servicios Boleta
@@ -14,7 +12,7 @@ export class BoletaService {
     tableName: string;
     constructor(
         @InjectRepository(BoletaEntity)
-        private repository: Repository<BoletaEntity>
+        private repository: Repository<BoletaEntity>,
     ) {
         this.tableName = "boletas"
     }
@@ -52,19 +50,60 @@ export class BoletaService {
     * @param data
     * @returns 
     */
-    async createRegisterEntity(data: BoletaDto) {
+    async createRegisterEntity(data: any) {
         if (!data || Object.keys(data).length === 0) {
             throw new HttpException(Parametros.OBJ_IS_NULL, HttpStatus.BAD_REQUEST);
         }
         try {
+            if (data.id === 0) { data.id = null }
             const registro = this.repository.create({
                 ...data,
                 /*id: data.id === 0 ? null : data.id,*/
-                codigoUPA: GenerarCodigoUtil.generarCodigoUPA(data)
+                // codigoUPA: GenerarCodigoUtil.generarCodigoUPA(data)
             });
 
+            console.log(registro);
             return await this.repository.save(registro);
         } catch (error) {
+            throw new HttpException(error.message, HttpStatus.INTERNAL_SERVER_ERROR);
+        }
+    }
+    /**
+     * Retorna todos los registros de boletas que se encuentran activos.
+     * @returns Promise<BoletaEntity[]>
+     */
+    async findActivos(): Promise<BoletaEntity[]> {
+        try {
+            return await this.repository.find({
+                where: {
+                    activo: true,
+                },
+            });
+        } catch (error) {
+            throw new HttpException(error.message, HttpStatus.INTERNAL_SERVER_ERROR);
+        }
+    }
+
+    /**
+     * @description Busca boletas filtrando por el código del encuestador.
+     * Se usa Query Builder para asegurar que la comparación se haga como string,
+     * ya que la columna en la DB suele ser VARCHAR/TEXT, incluso si el valor es numérico.
+     * @param codigoEncuestador El código del encuestador (viene como number desde el frontend).
+     * @returns Promise<BoletaEntity[]>
+     */
+    async findByCodigoEncuestador(codigoEncuestador: number): Promise<BoletaEntity[]> {
+        try {
+            // Convertimos el número a string y lo usamos en la consulta parametrizada
+            const codigoString = String(codigoEncuestador);
+
+            return await this.repository.createQueryBuilder('boleta')
+                // Aseguramos que el filtro se haga en base a la propiedad de la Entity
+                // (TypeORM mapea 'codigoEncuestador' a 'bol_codigo_encuestador')
+                .where('boleta.codigoEncuestador = :codigo', { codigo: codigoString })
+                .getMany();
+
+        } catch (error) {
+            console.error('Error en findByCodigoEncuestador:', error);
             throw new HttpException(error.message, HttpStatus.INTERNAL_SERVER_ERROR);
         }
     }

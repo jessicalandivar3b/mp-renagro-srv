@@ -1,5 +1,5 @@
 import { HttpException, HttpStatus } from '@nestjs/common';
-import { AuditoriaClass } from 'boletas/utils/micro.entities.utils';
+import { AuditoriaClass } from '../../boletas/utils/micro.entities.utils';
 
 export class AuditoriaUtils {
   static auditoriaEntity(

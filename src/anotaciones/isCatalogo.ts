@@ -4,7 +4,7 @@ import {
   ValidationOptions,
   registerDecorator,
 } from 'class-validator';
-import { CatalogoUtils } from 'catalogo/utils/catalogo.utils';
+import { CatalogoUtils } from '../catalogo/utils/catalogo.utils';
 
 /**
  * Decorador para validar si existe el codigo de catalogo

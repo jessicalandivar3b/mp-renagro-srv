@@ -2,8 +2,8 @@ import { HttpService } from '@nestjs/axios';
 import { HttpStatus, Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { Request } from 'express';
-import { ApiUtils } from 'utils/api.utils';
-import { HttpServiceApi } from 'utils/http.service';
+import { ApiUtils } from '../../utils/api.utils';
+import { HttpServiceApi } from '../../utils/http.service';
 import { AuditoriaInterface } from '../interface/auditoria.interface';
 import { AuditoriaUtils } from '../utils/auditoria.utils';
 
@@ -12,7 +12,7 @@ export class AuditoriaService {
   constructor(
     private configService: ConfigService,
     private httpServiceApi: HttpServiceApi,
-  ) {}
+  ) { }
 
   /**
    * Servicio estatico para llamar sin instanciar

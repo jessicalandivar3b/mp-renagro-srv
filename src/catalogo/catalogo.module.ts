@@ -1,7 +1,7 @@
 import { HttpModule } from '@nestjs/axios';
 import { Module } from '@nestjs/common';
-import { HttpServiceApi } from 'utils/http.service';
-import { AuditoriaService } from 'auditoria/service/auditoria.service';
+import { AuditoriaService } from '../auditoria/service/auditoria.service';
+import { HttpServiceApi } from '../utils/http.service';
 import { CatalogoController } from './controllers/catalogo.controller';
 import { CatalogoService } from './services/catalogo.service';
 
@@ -15,4 +15,4 @@ import { CatalogoService } from './services/catalogo.service';
   providers: [CatalogoService, HttpServiceApi, AuditoriaService],
   controllers: [CatalogoController],
 })
-export class CatalogoModule {}
+export class CatalogoModule { }

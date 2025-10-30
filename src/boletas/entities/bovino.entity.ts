@@ -77,6 +77,9 @@ export class BovinoEntity extends BaseEntity {
   vacasSeca: number;
   @Column({ name: "bov_vacona", nullable: true })
   vacona: number;
+  //Relaciones a
+  @Column({ name: "bol_id", nullable: true })
+  bolId: number;
   //Auditoria
   @Column({ name: "bov_reg_usu", nullable: false })
   regUsuario: number;

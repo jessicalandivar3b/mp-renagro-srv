@@ -1,6 +1,6 @@
 import { HttpException, HttpStatus } from '@nestjs/common';
 import { CatalogoUtils } from 'catalogo/utils/catalogo.utils';
-import { Parametros } from 'utils/parametros';
+import { Parametros } from '../../utils/parametros';
 import { TerrenoDto } from '../dto/terreno.dto';
 
 /**

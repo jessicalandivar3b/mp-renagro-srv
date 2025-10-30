@@ -14,3 +14,5 @@ docker-compose up -d
 
 ```
 6. Levantar: ``` npm run start.dev ```
+
+http://localhost:3000/api/consulta

@@ -53,6 +53,9 @@ export class PolloEntity extends BaseEntity {
   isPolloCorresponde: boolean;
   @Column({ name: "pol_razon_no_registro", nullable: true })
   razonNoRegistro: string;
+  //Relaciones a
+  @Column({ name: "bol_id", nullable: true })
+  bolId: number;
   //Auditoria
   @Column({ name: "pol_reg_usu", nullable: false })
   regUsuario: number;

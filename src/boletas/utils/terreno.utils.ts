@@ -1,5 +1,5 @@
 import { HttpException, HttpStatus } from '@nestjs/common';
-import { Parametros } from 'utils/parametros';
+import { Parametros } from '../../utils/parametros';
 import { TerrenoDto } from '../dto/terreno.dto';
 import { CultivoUtils } from './cultivo.utils';
 
@@ -72,15 +72,15 @@ export class TerrenoUtils {
         if (!Number.isInteger(item.superficie)) {
           obserSuperficie.push(
             ' El valor ' +
-              item.superficie +
-              ' debe ser un número entero para superficie terreno.',
+            item.superficie +
+            ' debe ser un número entero para superficie terreno.',
           );
         }
         if (item.superficie < 1 || item.superficie > 99999) {
           obserSuperficie.push(
             ' El valor ' +
-              item.superficie +
-              ' debe estar en el rango de 1 a 9999 para superficie terreno.',
+            item.superficie +
+            ' debe estar en el rango de 1 a 9999 para superficie terreno.',
           );
         }
       }
@@ -104,8 +104,8 @@ export class TerrenoUtils {
             if (!Number.isInteger(cultivo.superficiePlantada)) {
               obserSuperficie.push(
                 ' El valor ' +
-                  cultivo.superficiePlantada +
-                  ' debe ser un número entero para superficie cultivo.',
+                cultivo.superficiePlantada +
+                ' debe ser un número entero para superficie cultivo.',
               );
             }
           }
@@ -115,8 +115,8 @@ export class TerrenoUtils {
             if (!Number.isInteger(cultivo.superficieRiego)) {
               obserSuperficie.push(
                 ' El valor ' +
-                  cultivo.superficieRiego +
-                  ' debe ser un número entero para superficie cultivo riego.',
+                cultivo.superficieRiego +
+                ' debe ser un número entero para superficie cultivo riego.',
               );
             }
           }
@@ -145,8 +145,8 @@ export class TerrenoUtils {
           if (!Number.isInteger(forestal.superficiePlantada)) {
             obserSuperficie.push(
               ' El valor ' +
-                forestal.superficiePlantada +
-                ' debe ser un número entero para superficie forestal.',
+              forestal.superficiePlantada +
+              ' debe ser un número entero para superficie forestal.',
             );
           }
           if (
@@ -155,8 +155,8 @@ export class TerrenoUtils {
           ) {
             obserSuperficie.push(
               ' El valor ' +
-                forestal.superficiePlantada +
-                ' debe estar en el rango de 1 a 9999 para superficie forestal.',
+              forestal.superficiePlantada +
+              ' debe estar en el rango de 1 a 9999 para superficie forestal.',
             );
           }
         }

@@ -1,12 +1,11 @@
 import { HttpService } from '@nestjs/axios';
 import { HttpException, HttpStatus, Injectable } from '@nestjs/common';
-import { AxiosError } from 'axios';
-import { AxiosRequestConfig } from 'axios';
+import { AxiosError, AxiosRequestConfig } from 'axios';
 import { catchError, firstValueFrom } from 'rxjs';
 
 @Injectable()
 export class HttpServiceApi {
-  constructor(private httpService: HttpService) {}
+  constructor(private httpService: HttpService) { }
 
   /**
    * Consumir Servicios POST

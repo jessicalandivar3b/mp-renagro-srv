@@ -1,11 +1,9 @@
-import { HttpException, HttpStatus } from '@nestjs/common';
 import {
   ValidationArguments,
   ValidationOptions,
   registerDecorator,
 } from 'class-validator';
-import { NumberUtil } from 'utils/number.util';
-('src/api/boleta/utils/texto.utils');
+import { NumberUtil } from '../utils/number.util';
 
 /**
  * Decorador para validar si contiene alfanumericos

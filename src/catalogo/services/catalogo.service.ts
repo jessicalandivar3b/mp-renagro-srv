@@ -1,6 +1,6 @@
 import { HttpException, HttpStatus, Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { HttpServiceApi } from 'utils/http.service';
+import { HttpServiceApi } from '../../utils/http.service';
 import { ListaItem } from '../utils/ListaItem';
 import {
   ResponseCanton,
@@ -62,7 +62,7 @@ export class CatalogoService {
       await Promise.all(
         this.listaIds.map(async (id) => {
           const response = await this.httpServiceApi.get(
-            (urlApi ||"")+(service||"") + id,
+            (urlApi || "") + (service || "") + id,
             header,
           );
           const responseCatalogo: ResponseCatalogo = response;
@@ -81,12 +81,13 @@ export class CatalogoService {
       urlApi = this.configService.get<string>('URL_API_SERVICIOS');
       service = this.configService.get<string>(
         'SERVICE_PATH_CATA_UBI_FIND_ALL',
-        
+
       );
       if (urlApi === undefined || service === undefined) {
         throw new HttpException("service o urlApi indefinido", HttpStatus.INTERNAL_SERVER_ERROR
-        );}
-      const response = await this.httpServiceApi.get((urlApi ||"")+(service||""), header);
+        );
+      }
+      const response = await this.httpServiceApi.get((urlApi || "") + (service || ""), header);
       const catalogosList: ResponseProvincia[] = response; //[]
       await Promise.all(
         catalogosList.map(async (prov) => {
@@ -104,8 +105,9 @@ export class CatalogoService {
               'SERVICE_PATH_CATA_UBI_FIND_CANT',
             );
             if (urlApi === undefined || findCantonService === undefined) {
-            throw new HttpException("findCantonService o urlApi indefinido", HttpStatus.INTERNAL_SERVER_ERROR
-            );}
+              throw new HttpException("findCantonService o urlApi indefinido", HttpStatus.INTERNAL_SERVER_ERROR
+              );
+            }
             const responseCant = await this.httpServiceApi.get(
               urlApi + findCantonService + prov.ubi_id,
               header,
@@ -129,8 +131,9 @@ export class CatalogoService {
                   'SERVICE_PATH_CATA_UBI_FIND_PARR',
                 );
                 if (urlApi === undefined || findUbiParr === undefined) {
-                throw new HttpException("findUbiParr o urlApi indefinido", HttpStatus.INTERNAL_SERVER_ERROR
-                );}
+                  throw new HttpException("findUbiParr o urlApi indefinido", HttpStatus.INTERNAL_SERVER_ERROR
+                  );
+                }
                 const responseParr = await this.httpServiceApi.get(
                   urlApi + findUbiParr + cant.ubi_id,
                   header,

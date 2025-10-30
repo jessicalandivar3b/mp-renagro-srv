@@ -1,5 +1,5 @@
 import { HttpException, HttpStatus } from '@nestjs/common';
-import { Parametros } from 'utils/parametros';
+import { Parametros } from '../../utils/parametros';
 import { PersonaDto } from '../dto/persona.dto';
 import { Dinardap } from './boleta.interface.utils';
 
@@ -20,7 +20,7 @@ export class IdentificacionUtil {
       } else {
         throw new HttpException(
           'Los datos de persona por Dinardap no coinciden con el valor: ' +
-            persona.identificacion,
+          persona.identificacion,
           HttpStatus.BAD_REQUEST,
         );
       }
@@ -65,8 +65,8 @@ export class IdentificacionUtil {
       if (valor.length !== 10) {
         throw new HttpException(
           'La identificacion de indocumentado ' +
-            valor +
-            ' no cumple con el numero de digitos validos. 10',
+          valor +
+          ' no cumple con el numero de digitos validos. 10',
           HttpStatus.BAD_REQUEST,
         );
       }
@@ -74,8 +74,8 @@ export class IdentificacionUtil {
       if (!allNines) {
         throw new HttpException(
           'La identificacion de indocumentado ' +
-            valor +
-            ' contiene caracteres no validos, todos deben ser 9 ',
+          valor +
+          ' contiene caracteres no validos, todos deben ser 9 ',
           HttpStatus.BAD_REQUEST,
         );
       }

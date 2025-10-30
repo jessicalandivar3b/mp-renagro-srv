@@ -4,7 +4,7 @@ import {
   ValidationOptions,
   registerDecorator,
 } from 'class-validator';
-import { TextoUtils } from 'utils/texto.utils';
+import { TextoUtils } from '../utils/texto.utils';
 
 /**
  * Decorador para validar si contiene alfanumericos

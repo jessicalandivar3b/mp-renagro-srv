@@ -1,32 +1,56 @@
-import { ApiProperty } from '@nestjs/swagger';
 import {
   IsBoolean,
   IsNumber,
   IsOptional,
-  IsString,
-  Max,
-  MaxLength,
-  Min,
+  IsString
 } from 'class-validator';
-import { IsAlfanumerico } from 'anotaciones/isAlfanumerico';
-import { IsCatalogo } from 'anotaciones/isCatalogo';
-import { IsNumero } from 'anotaciones/isNumero';
-import { IsTexto } from 'anotaciones/isTexto';
 
 export class MiembroHogarDto {
+  @IsNumber()
+  id: number;
+  @IsNumber()
+  @IsOptional()
   noHogar: number;
+  @IsString()
+  @IsOptional()
   primerNombre: string;
+  @IsString()
+  @IsOptional()
   primerApellido: string;
+  @IsString()
+  @IsOptional()
   tipoIdentificacion: string;
+  @IsString()
+  @IsOptional()
   identificacion: string;
+  @IsString()
+  @IsOptional()
   relacionPersonaProd: string;
+  @IsString()
+  @IsOptional()
   manejoTerrenos: string;
+  @IsNumber()
+  @IsOptional()
   edad: number;
+  @IsString()
+  @IsOptional()
   genero: string;
+  @IsString()
+  @IsOptional()
   autoidentificacion: string;
+  @IsString()
+  @IsOptional()
   nivelInstruccion: string;
+  @IsNumber()
+  @IsOptional()
   anioMasAltoAprobado: number;
+  @IsNumber()
+  @IsOptional()
   numeroHorasSemanales: number;
+  @IsBoolean()
+  @IsOptional()
   isFueRemunerado: boolean;
+  @IsNumber()
+  @IsOptional()
   horasOtrasResponsabilidades: number;
 }

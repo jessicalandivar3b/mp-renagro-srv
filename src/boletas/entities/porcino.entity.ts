@@ -49,6 +49,9 @@ export class PorcinoEntity extends BaseEntity {
   totalHembraPor: number;
   @Column({ name: "por_total_macho_por", nullable: true })
   totalMachoPor: number;
+  //Relaciones a
+  @Column({ name: "bol_id", nullable: true })
+  bolId: number;
   //Auditoria
   @Column({ name: "por_reg_usu", nullable: false })
   regUsuario: number;

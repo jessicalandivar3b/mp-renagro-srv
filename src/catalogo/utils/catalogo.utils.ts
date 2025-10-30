@@ -1,7 +1,7 @@
 import { HttpException, HttpStatus } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import * as fs from 'fs';
-import { ApiUtils } from 'utils/api.utils';
+import { ApiUtils } from '../../utils/api.utils';
 import { ListaEquivalencia } from './ListaEquivalencia';
 import { ListaItem } from './ListaItem';
 import { DataJSON } from './catalogo.interfaces';

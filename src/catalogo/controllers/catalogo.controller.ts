@@ -1,20 +1,10 @@
 import {
   Controller,
-  Get,
-  HttpException,
-  HttpStatus,
-  Req,
-  Res,
-  UseFilters,
-  UseGuards,
+  UseFilters
 } from '@nestjs/common';
-import { AuthGuard } from '@nestjs/passport';
-import { ApiBearerAuth, ApiOperation, ApiTags } from '@nestjs/swagger';
-import { Request, Response } from 'express';
-import { AuditoriaInterface } from 'auditoria/interface/auditoria.interface';
+import { ApiTags } from '@nestjs/swagger';
 import { HttpExceptionFilter } from 'providers/http-exception.filter';
 import { CatalogoService } from '../services/catalogo.service';
-import { ListaItem } from '../utils/ListaItem';
 
 @ApiTags('Api Catalogos')
 @Controller('api-renagro/catalogo')
@@ -22,7 +12,7 @@ import { ListaItem } from '../utils/ListaItem';
 export class CatalogoController {
   constructor(
     private microCatalogoService: CatalogoService,
-  ) {}
+  ) { }
   /*@ApiOperation({
     summary: 'Obtener todos los catalogos',
     description:

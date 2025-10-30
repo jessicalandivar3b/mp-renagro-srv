@@ -21,6 +21,9 @@ export class PersonaEntity extends BaseEntity {
   segundoNombre: string;
   @Column({ name: "per_tipo_identificacion", nullable: true })
   tipoIdentificacion: string;
+  //Relaciones a
+  @Column({ name: "bol_id", nullable: true })
+  bolId: number;
   //Auditoria
   @Column({ name: "per_reg_usu", nullable: false })
   regUsuario: number;

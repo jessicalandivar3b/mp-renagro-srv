@@ -158,7 +158,7 @@ export class BoletaUtils {
    * @returns
    */
   static generaRespuestaPesonaDtoProductora(persona: PersonaClass): PersonaDto {
-    const personaProDto = new PersonaDto();
+    const personaProDto = new PersonaDto({});
     try {
       if (persona !== null) {
         personaProDto.isPersonaNatural = persona.personaNatural;

@@ -1,4 +1,3 @@
-/* eslint-disable prettier/prettier */
 import {
   ArgumentsHost,
   Catch,
@@ -6,7 +5,7 @@ import {
   HttpException,
 } from '@nestjs/common';
 import { Request, Response } from 'express';
-import { ApiUtils } from 'utils/api.utils';
+import { ApiUtils } from '../utils/api.utils';
 
 @Catch(HttpException)
 export class HttpExceptionFilter implements ExceptionFilter {
@@ -19,7 +18,7 @@ export class HttpExceptionFilter implements ExceptionFilter {
       JSON.stringify(exception.getResponse()),
     );
 
-    const metodo = this.metodoDesdeStackTrace(exception.stack||"");
+    const metodo = this.metodoDesdeStackTrace(exception.stack || "");
     const usuarioToken = ApiUtils.recuperaUsuarioToken(request);
 
     const respuestaError = {

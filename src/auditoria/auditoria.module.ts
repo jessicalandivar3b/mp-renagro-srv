@@ -1,6 +1,6 @@
 import { HttpModule } from '@nestjs/axios';
 import { Module } from '@nestjs/common';
-import { HttpServiceApi } from 'utils/http.service';
+import { HttpServiceApi } from '../utils/http.service';
 
 @Module({
   imports: [
@@ -11,4 +11,4 @@ import { HttpServiceApi } from 'utils/http.service';
   ],
   providers: [HttpServiceApi],
 })
-export class AuditoriaModule {}
+export class AuditoriaModule { }

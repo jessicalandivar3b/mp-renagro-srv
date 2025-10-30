@@ -1,7 +1,7 @@
-import { BaseEntity, Column, Entity, PrimaryGeneratedColumn } from 'typeorm';
+import { BaseEntity, Column, Entity, PrimaryGeneratedColumn, UpdateDateColumn } from 'typeorm';
 
 
-@Entity({ name: 'boletas', schema: 'prueba_boleta' })
+@Entity('boletas')
 export class BoletaEntity extends BaseEntity {
   @PrimaryGeneratedColumn('increment', { name: "bol_id" })
   id: number;
@@ -344,5 +344,21 @@ export class BoletaEntity extends BaseEntity {
   estado: number;
   @Column({ name: "bol_eliminado", nullable: true })
   eliminado: boolean;
+  //Adicionales
+  @Column({ name: "usuario_cod", nullable: true })
+  usuarioCod: string;
+
+  @UpdateDateColumn({ name: "fecha_act", nullable: true })
+  fechaAct: Date;
+
+  @Column({ name: "activo", nullable: true })
+  activo: boolean;
+
+  @Column({ name: "fecha_inicio", nullable: true })
+  fechaInicio: Date;
+
+  @Column({ name: "fecha_fin", nullable: true })
+  fechaFin: Date;
 }
+
 

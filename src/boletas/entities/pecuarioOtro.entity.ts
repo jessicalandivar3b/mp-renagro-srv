@@ -39,6 +39,9 @@ export class PecuarioOtroEntity extends BaseEntity {
   pato: number;
   @Column({ name: "peot_pavo", nullable: true })
   pavo: number;
+  //Relaciones a
+  @Column({ name: "bol_id", nullable: true })
+  bolId: number;
   //Auditoria
   @Column({ name: "peot_reg_usu", nullable: false })
   regUsuario: number;
